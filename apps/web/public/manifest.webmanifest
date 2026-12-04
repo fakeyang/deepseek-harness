@@ -1,6 +1,6 @@
 {
-  "name": "DataAgent",
-  "short_name": "DataAgent",
+  "name": "DeepSeek Harness",
+  "short_name": "DSH",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

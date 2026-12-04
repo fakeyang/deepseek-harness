@@ -1,13 +1,13 @@
-import { BrandWordmark } from '@deepseek-ai/dsh-client-ui-primitives'
+import { BrandWordmark, FishLogo } from '@deepseek-ai/dsh-client-ui-primitives'
 import type { SidebarBrandMarkOwnerProps } from '@deepseek-ai/dsh-client-ui-sidebar/client'
 
 /**
- * Render the local brand mark with the presentation requested by its host surface.
+ * Render the official mark with the presentation requested by its host surface.
  * @param props - Host-supplied mark presentation.
- * @returns the local brand mark.
+ * @returns the official whale mark.
  */
 export function OfficialBrandMark({ size }: SidebarBrandMarkOwnerProps) {
-  return <img src="/brand-logo.png" width={size} height={size} alt="" />
+  return <FishLogo size={size} />
 }
 
 /**
